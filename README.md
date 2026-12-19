@@ -10,14 +10,11 @@
 ## 🧑‍💻 About me
 - 🔭 I'm learning JavaScript
 - 🌱 I build websites with Node.js
-- 📫 Contact: your-email@example.com
+- 📫 Contact: r4games44@gmail.com
 
 ## 🛠️ My skills
-![Skills](https://skillicons.dev/icons?i=html,css,js,nodejs,git,github)
+😥**no skills**
 
-## 📂 Projects
-- **Project 1**: short description of what it does
-- **Project 2**: short description of what it does
 
 ## 📊 GitHub stats
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+![Stats](https://github.com/R4gamesYT455555/R4gamesYT455555)
