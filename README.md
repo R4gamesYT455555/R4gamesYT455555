@@ -1,3 +1,8 @@
+# 👨‍🎓Smail Rayane
+'**I hate jews🧃🙋‍♂️**'
+
+---
+
 <h1 align="center">Hi 👋, I'm Rayane</h1>
 <h3 align="center">Junior Web Developer from Algeria 🇩🇿</h3>
 
