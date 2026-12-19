@@ -1,5 +1,5 @@
 # 👨‍🎓Smail Rayane
-`**I hate jews🧃🙋‍♂️**`
+`**I hate Jews**🧃🙋‍♂️`
 
 ---
 
