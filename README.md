@@ -16,5 +16,5 @@
 😥**no skills**
 
 
-## 📊 GitHub stats
-![Stats](https://www.githubstatus.com/)
+## 📊 Infos
+![My Skills](https://skillicons.dev/icons?i=html,css,js,nodejs,git,github)
