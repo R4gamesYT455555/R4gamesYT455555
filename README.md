@@ -17,4 +17,4 @@
 
 
 ## 📊 GitHub stats
-![Stats](https://github.com/R4gamesYT455555/R4gamesYT455555)
+![Stats](https://www.githubstatus.com/)
