@@ -7,7 +7,7 @@
 <h3 align="center">Junior Web Developer from Algeria 🇩🇿</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&lines=Web+Developer;Learning+Full+Stack+Devloppment;Building+websites" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&lines=Web+Developer;Learning+Full+Stack+Devleoppment;Building+websites" alt="Typing animation" />
 </p>
 
 ---
