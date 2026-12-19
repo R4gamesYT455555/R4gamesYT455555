@@ -22,4 +22,4 @@
 
 
 ## 📊 Infos
-![My Skills](https://skillicons.dev/icons?i=youtube,instagram,git,githu)
+![My Skills](https://skillicons.dev/icons?i=linkedin,instagram,git,github)
