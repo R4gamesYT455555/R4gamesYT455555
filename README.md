@@ -34,5 +34,5 @@
   </tr>
 </table>
 <p align="center">
-  <img src="thankss" alt="Thanks" width="400">
+  <img src="thankss.gif" alt="Thanks" width="400">
 </p>
