@@ -1,5 +1,5 @@
 # 👨‍🎓Smail Rayane
-**`I hate Jews🧃🙋‍♂️`**
+**`I hate strawberry juice🧃🙋‍♂️`**
 
 ---
 
@@ -33,3 +33,6 @@
   </td>
   </tr>
 </table>
+<p align="center">
+  <img src="thankss" alt="Thanks" width="400">
+</p>
