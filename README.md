@@ -24,6 +24,10 @@
 ## 📊 Infos
 ![My Skills](https://skillicons.dev/icons?i=linkedin,instagram,git,github)
 ## ⬇️ MY PIC
+<p align="center">
+  <img src="thankss.gif" alt="Thanks" width="400">
+</p>
+
 <table>
   <tr>
       <td align="center" width="33%">
@@ -33,6 +37,3 @@
   </td>
   </tr>
 </table>
-<p align="left">
-  <img src="thankss.gif" alt="Thanks" width="400">
-</p>
