@@ -32,7 +32,7 @@
   <tr>
       <td align="center" width="33%">
     <a href="https://github.com/R4gamesYT455555">
-      <img src="https://github.com/R4gamesYT455555/R4gamesYT455555/blob/main/Gemini_Generated_Image.jpeg?raw=true" alt="Project 1 image" width="33%">
+      <img src="Gemini_Generated_Image.jpeg" alt="Project 1 image" width="33%">
     </a>
   </td>
   </tr>
