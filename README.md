@@ -1,5 +1,5 @@
 # 👨‍🎓Smail Rayane
-**`I hate strawberry juice🧃🙋‍♂️`**
+**`I hate JEWS🧃🙋‍♂️`**
 
 ---
 
