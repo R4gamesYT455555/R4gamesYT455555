@@ -33,6 +33,6 @@
   </td>
   </tr>
 </table>
-<p align="center">
+<p align="left">
   <img src="thankss.gif" alt="Thanks" width="400">
 </p>
