@@ -28,7 +28,7 @@
   <img src="thankss.gif" alt="Thanks" width="400">
 </p>
 
-<table>
+<table align="center">
   <tr>
       <td align="center" width="33%">
     <a href="https://github.com/R4gamesYT455555">
